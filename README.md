@@ -1,4 +1,4 @@
-# yandexapple
+# Yandex Music to Apple Music transfer
 
 Скрипт на Python для переноса лайкнутых треков («Мне нравится») и плейлистов из Яндекс Музыки в Apple Music.
 
