@@ -14,8 +14,8 @@
 ## Установка
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/yandexapple.git
-cd yandexapple
+git clone https://github.com/unfeelbtw/ym-to-am.git
+cd ym-to-am
 
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -25,6 +25,9 @@ copy .env.example .env
 
 На macOS / Linux:
 ```bash
+git clone https://github.com/unfeelbtw/ym-to-am.git
+cd ym-to-am
+
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
