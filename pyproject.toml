@@ -3,7 +3,7 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "yandex-to-apple-music"
+name = "ym-to-am"
 version = "1.0.0"
 description = "Free CLI tool to transfer liked tracks (into Favourite Songs ★) and playlists from Yandex Music to Apple Music without an Apple Developer account."
 readme = "README.md"
